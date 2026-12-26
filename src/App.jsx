@@ -145,7 +145,7 @@ export default function App() {
   return (
     <I18nProvider>
       <AppStateProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <AppRoutes />
         </BrowserRouter>
       </AppStateProvider>
